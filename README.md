@@ -1,6 +1,6 @@
 # Hey there! 👋 I'm Kruten
 
-### 👨‍💻 IT Graduate | Python | SQL | Front-End Development | AI/ML | Data Analysis
+### 👨‍💻 IT Graduate | Python | SQL | Front-End Development | AI/ML | Data Analysis | Linux
 
 I'm an Information Technology graduate passionate about technology, problem-solving, and building practical projects. I enjoy exploring new technologies and continuously improving my technical skills.
 
@@ -11,6 +11,7 @@ I'm an Information Technology graduate passionate about technology, problem-solv
 - 🗄️ Learning and working with SQL
 - 🤖 Interested in Artificial Intelligence and Machine Learning
 - 📊 Exploring Data Analysis
+- 🐧 Learning Linux and its ecosystem
 - 💻 Passionate about software development
 - 📚 Always learning something new
 
@@ -19,6 +20,7 @@ I'm an Information Technology graduate passionate about technology, problem-solv
 - **Languages:** Python, SQL
 - **Web Technologies:** HTML, CSS, JavaScript
 - **Database:** MySQL
+- **Operating Systems:** Linux
 - **Areas of Interest:** AI/ML, Data Analysis, Software Development, Front-End Development
 
 ### 📌 Featured Project
@@ -29,7 +31,6 @@ A machine learning project focused on detecting Amyotrophic Lateral Sclerosis (A
 
 - Techniques: MFCC, SVM, Random Forest, Neural Networks
 - Backend: Python, FastAPI
-- Repository: [ALS Classifier](https://github.com/unborntadpole/als-classifier)
 
 ### 🎯 My Goal
 
