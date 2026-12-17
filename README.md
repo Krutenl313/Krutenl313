@@ -32,10 +32,5 @@ A machine learning project focused on detecting Amyotrophic Lateral Sclerosis (A
 - Techniques: MFCC, SVM, Random Forest, Neural Networks
 - Backend: Python, FastAPI
 
-### 🎯 My Goal
+Portfolio:https://krutenl313.github.io/
 
-To keep learning, build meaningful projects, improve my technical skills, and grow as a developer.
-
----
-
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories.*
